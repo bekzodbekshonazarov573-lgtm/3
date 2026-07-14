@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+<div class="container">
+        <!-- 1-TOPSHIRIQ: TEMPERATURA KONVERTERI -->
+        <section class="card">
+            <h2>Temperatura konverteri</h2>
+            <div class="form-group">
+                <label for="celsius">Harorat celsiyda:</label>
+                <input type="number" id="celsius" placeholder="30">
+            </div>
+            <p class="result-text">Harorat Farengeytda: <strong id="fahrenheitResult">?</strong> F</p>
+            <button onclick="convertTemperature()">Hisobla</button>
+        </section>
+
+        <hr>
+
+
+ 
+<section class="card dynamic-decision">
+            <h2>Yugurishga chiqamizmi?</h2>
+            
+            <div id="decisionResult" class="decision-display">HA / YO'Q</div>
+
+            <div class="form-group">
+                <label for="weatherTemp">Havo harorati:</label>
+                <input type="number" id="weatherTemp" placeholder="22" oninput="checkRunningDecision()">
+            </div>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" id="isRaining" onchange="checkRunningDecision()">
+                    Yomg'ir yog'yaptimi?
+                </label>
+            </div>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" id="isGymOpen" onchange="checkRunningDecision()">
+                    Trenajor zali ochiqmi?
+                </label>
+            </div>
+        </section>
+    </div>
+  <script src="./main.js"></script>
+</body>
+</html>
